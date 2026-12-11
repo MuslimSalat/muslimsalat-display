@@ -189,7 +189,7 @@ date range (today: fixed times you update), and Qur'an/hadith slides between pra
 
 ```
 python3 tools/serve.py 8765          # http://127.0.0.1:8765/ with caching off
-node --test test/                    # unit tests: time parsing, zones and DST, iqamah rules, phases, Ramadan, links
+node --test test/core.test.mjs       # unit tests: time parsing, zones and DST, iqamah rules, phases, Ramadan, links
 node test/offline-check.mjs          # loads in headless Chrome, cuts the network and the server, reloads, checks times
 node tools/build-i18n.mjs            # rebuilds web/i18n/ from tools/plugin-words.json and tools/strings/*.json
 node tools/build-sw.mjs              # rebuilds web/sw.js (file list and version); run after any change in web/

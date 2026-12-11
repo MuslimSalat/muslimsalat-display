@@ -23,7 +23,7 @@ jobs:
         with:
           node-version: 22
       - name: Unit tests
-        run: node --test test/
+        run: node --test test/core.test.mjs
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
