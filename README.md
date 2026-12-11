@@ -215,8 +215,8 @@ shared terms). Corrections from native speakers are welcome: edit `tools/strings
 `android/` is a thin wrapper: one Activity with a full-screen WebView, the `web/` folder packed into the APK as assets
 and served from `https://appassets.androidplatform.net` (so it starts with no internet and keeps its settings in the
 WebView's storage), a leanback launcher banner, keep-screen-on, immersive full screen, Menu → setup, Back → close setup
-or (twice) leave, and a boot receiver to come back after a power cut. Package `com.muslimsalat.display`, minSdk 22
-(Fire OS 5+), targetSdk 36. The page needs a WebView based on Chromium 87 or later (any Android TV or Fire TV updated in
+or (twice) leave, and a boot receiver to come back after a power cut. Package `com.muslimsalat.display`, minSdk 24
+(Android 7 / Fire OS 6+, which Google Play's automatic protection requires), targetSdk 36. The page needs a WebView based on Chromium 87 or later (any Android TV or Fire TV updated in
 the last few years).
 
 ```

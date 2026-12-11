@@ -19,7 +19,7 @@ android {
 
     defaultConfig {
         applicationId = "com.muslimsalat.display"
-        minSdk = 22          // Fire TV (Fire OS 5 and later) and Android TV 5.1+
+        minSdk = 24          // Android TV 7+ and Fire TV (Fire OS 6+); Play automatic protection needs 24
         targetSdk = 36
         versionCode = 1
         versionName = "1.0.0"

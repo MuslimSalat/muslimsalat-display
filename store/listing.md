@@ -1,6 +1,8 @@
 # Store listings — MuslimSalat Display
 
-Prepared 11 Dec 2026. Nothing is submitted yet: both stores need the publisher's own developer account (see the end).
+Prepared 11 Dec 2026.
+
+**Status (11 Dec 2026):** Google Play — app created in the Noora Labs account (`com.muslimsalat.display`, app id 4974630776570103012); store listing, graphics, phone/tablet/TV screenshots, TV banner, all App content forms except the content rating, Lifestyle category, contacts, Android TV opt-in, 178 countries and a production release 1.0.0 (1) with the signed bundle are saved. Left: the IARC content rating, then *Send for review* in Publishing overview. Amazon Appstore — waits for a developer account.
 
 Package: `com.muslimsalat.display` · Version 1.0.0 (code 1) · Free, no ads, no in-app purchases.
 Privacy policy URL: https://muslimsalat.github.io/muslimsalat-display/privacy.html (text in `privacy-policy.md`).
