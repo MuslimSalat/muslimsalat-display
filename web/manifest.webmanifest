@@ -1,0 +1,16 @@
+{
+  "name": "MuslimSalat Display",
+  "short_name": "Salat Display",
+  "description": "Prayer times screen for mosque TVs: adhan and iqamah, countdowns, Jumu'ah, Hijri date and Ramadan times.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#10172E",
+  "theme_color": "#10172E",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "assets/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>MuslimSalat Display — mosque prayer times screen</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="A free prayer times screen for mosque TVs: adhan and iqamah times, countdowns, Jumu'ah, Hijri date and Ramadan times, from your local mosque's timetable on muslimsalat.com.">
+<meta name="theme-color" content="#10172E">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="css/display.css">
+</head>
+<body class="theme-astrolabe">
+
+<div id="stage" class="landscape" aria-live="off">
+  <header id="top">
+    <div class="brand">
+      <img src="assets/logo.png" alt="" class="logo">
+      <div>
+        <h1 id="mosque">MuslimSalat</h1>
+        <div id="source"></div>
+      </div>
+    </div>
+    <div id="dates">
+      <div id="greg"></div>
+      <div id="hijri"></div>
+    </div>
+  </header>
+
+  <section id="clockside">
+    <div id="dial" aria-hidden="true">
+      <img class="plate" src="assets/art/body.webp" alt="">
+      <img class="rete" id="rete" src="assets/art/rete.webp" alt="">
+      <svg id="ring" viewBox="0 0 1000 1000"></svg>
+    </div>
+    <div id="clock"><span class="hms" dir="ltr"><span id="hm"></span><span id="sec"></span></span><span id="ampm"></span></div>
+    <div id="hero">
+      <div id="heroLabel"></div>
+      <div id="heroCount"></div>
+      <div id="heroAt"></div>
+    </div>
+  </section>
+
+  <section id="tableside">
+    <table id="times">
+      <thead><tr><th id="thPrayer"></th><th id="thAdhan"></th><th id="thIqamah"></th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </section>
+
+  <footer id="foot">
+    <div id="slides"></div>
+    <div id="jumuahNote" hidden></div>
+    <div id="ramadan" hidden>
+      <div class="ramTitle" id="ramTitle"></div>
+      <div class="ramItem"><span class="lbl" id="suhoorLbl"></span><span class="val" id="suhoorVal"></span><span class="sub" id="suhoorSub"></span></div>
+      <div class="ramItem"><span class="lbl" id="iftarLbl"></span><span class="val" id="iftarVal"></span><span class="sub" id="iftarSub"></span></div>
+    </div>
+  </footer>
+
+  <div id="status"></div>
+
+  <div id="overlay" hidden>
+    <div class="ovInner">
+      <div id="ovKicker"></div>
+      <div id="ovTitle"></div>
+      <div id="ovCount"></div>
+      <div id="ovPhones" hidden>
+        <svg viewBox="0 0 100 100" class="nophone" aria-hidden="true"><rect x="32" y="12" width="36" height="76" rx="7" fill="none" stroke="currentColor" stroke-width="6"/><circle cx="50" cy="78" r="3.5" fill="currentColor"/><line x1="14" y1="86" x2="86" y2="14" stroke="currentColor" stroke-width="7" stroke-linecap="round"/></svg>
+        <div><div id="ovPhonesText"></div><div id="ovRows"></div><div class="ar" id="ovRowsAr" lang="ar" dir="rtl">استووا واعتدلوا</div></div>
+      </div>
+      <div id="ovSlide"></div>
+    </div>
+  </div>
+</div>
+
+<button id="gear" type="button" aria-label="Setup" hidden>
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.4 13a7.6 7.6 0 0 0 0-2l2-1.6-2-3.4-2.4 1a7 7 0 0 0-1.7-1L15 3.5h-4L10.6 6a7 7 0 0 0-1.7 1l-2.4-1-2 3.4L6.6 11a7.6 7.6 0 0 0 0 2l-2 1.6 2 3.4 2.4-1a7 7 0 0 0 1.7 1l.4 2.5h4l.4-2.5a7 7 0 0 0 1.7-1l2.4 1 2-3.4zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg>
+</button>
+
+<div id="setup" hidden></div>
+
+<noscript><p style="font:24px sans-serif;padding:40px">MuslimSalat Display needs JavaScript.</p></noscript>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

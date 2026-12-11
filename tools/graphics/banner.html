@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<!-- TV banner and store art. Rendered by tools/graphics/render.sh with headless Chrome at the size in the URL. -->
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../web/assets/fonts/fonts.css">
+<style>
+  html, body { margin: 0; width: 100vw; height: 100vh; overflow: hidden; }
+  body { background: radial-gradient(ellipse at 25% 40%, #1D2850 0%, #10172E 60%, #0B1022 100%); color: #F3F1EA; display: flex; align-items: center; justify-content: center; gap: 3vw; font-family: Inter, sans-serif; }
+  img { height: 70vh; filter: drop-shadow(0 1vh 3vh rgba(0,0,0,.5)); }
+  .t { display: flex; flex-direction: column; }
+  .n { font: 600 min(21vh, 10.5vw)/1 Fraunces, serif; letter-spacing: -.01em; }
+  .d { font: 600 min(12vh, 6vw)/1.1 Inter, sans-serif; color: #E8B83A; letter-spacing: .04em; }
+  .s { font: 500 7vh/1.3 Inter, sans-serif; color: #AEB6C8; margin-top: 2vh; display: none; }
+  body.wide .s { display: block; }
+  body.wide img { height: 52vh; }
+  body.wide .n { font-size: 16vh; } body.wide .d { font-size: 9vh; }
+</style></head>
+<body><img src="../../web/assets/icon.svg" alt=""><div class="t"><div class="n">MuslimSalat</div><div class="d">DISPLAY</div><div class="s">Prayer times for the mosque TV</div></div>
+<script>if (location.hash === '#wide') document.body.classList.add('wide');</script>
+</body></html>
