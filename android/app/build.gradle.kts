@@ -4,10 +4,12 @@ plugins {
     id("com.android.application")
 }
 
-// The upload key stays outside the repository. If ../../keystore.properties or ~/.muslimsalat/display-keystore.properties
-// exists (storeFile as a full path, storePassword, keyAlias, keyPassword), release builds are signed with it.
+// The upload key stays outside the repository: the same upload key as the MuslimSalat and Global Quran apps
+// (Play App Signing allows one upload key for several apps). The first of these files that exists describes it
+// (storeFile as a full path, storePassword, keyAlias, keyPassword); without any, release builds are unsigned.
 val keyProps = Properties().apply {
-    listOf(rootProject.file("../keystore.properties"), File(System.getProperty("user.home"), ".muslimsalat/display-keystore.properties"))
+    listOf(".muslimsalat-signing", ".globalquran-signing")
+        .map { File(System.getProperty("user.home"), "$it/keystore.properties") }
         .firstOrNull { it.exists() }?.inputStream()?.use { load(it) }
 }
 
