@@ -2,7 +2,9 @@
 
 Prepared 11 Dec 2026.
 
-**Status (11 Dec 2026):** Google Play — submitted for review on 11 Dec 2026 (Noora Labs account, `com.muslimsalat.display`, app id 4974630776570103012): production release 1.0.0 (1), 178 countries, phones/tablets and Android TV (opted in to TV review), content rating Everyone / all ages, no ads, no advertising ID. Google says reviews usually take up to seven days. Amazon Appstore — waits for a developer account.
+**Status (11 Dec 2026):** Google Play — submitted for review on 11 Dec 2026 (Noora Labs account, `com.muslimsalat.display`, app id 4974630776570103012): production release 1.0.0 (1), 178 countries, phones/tablets and Android TV (opted in to TV review), content rating Everyone / all ages, no ads, no advertising ID. Google says reviews usually take up to seven days. 
+
+Amazon Appstore — developer account Noora Labs Ltd created 11 Dec 2026; app "MuslimSalat Display" (Lifestyle › Religion & Spirituality, 15 listing languages) set up with listing, icons, tablet and Fire TV screenshots, Fire TV icon and background, free in all countries, 18+, content rating questionnaire (location-based services: yes; everything else none), user-data questionnaire (approximate location and search history for app functionality, not shared), signed APK uploaded (DRM off, Fire tablets + Fire TV, automotive off), testing instructions added. Left: the export-compliance certification, then Submit for Review.
 
 Package: `com.muslimsalat.display` · Version 1.0.0 (code 1) · Free, no ads, no in-app purchases.
 Privacy policy URL: https://muslimsalat.github.io/muslimsalat-display/privacy.html (text in `privacy-policy.md`).
@@ -79,7 +81,7 @@ Play's Android TV review needs TV screenshots and the TV banner: use `graphics/t
 | App icon 512×512 | `graphics/icon-512.png` |
 | Feature graphic 1024×500 | `graphics/feature-graphic-1024x500.png` |
 | Android TV banner 1280×720 | `graphics/tv-banner-1280x720.png` |
-| TV screenshots 1920×1080 | `screenshots/astrolabe-1080p.png`, `light-1080p.png`, `dark-1080p.png`, `ramadan-arabic.png`, `countdown.png`, `iqamah.png` |
+| TV screenshots 1920×1080 | `screenshots/astrolabe-1080p.png`, `light-design-1080p.png`, `dark-1080p.png`, `ramadan-arabic.png`, `countdown.png`, `iqamah.png` |
 
 ## Amazon Appstore (Fire TV)
 

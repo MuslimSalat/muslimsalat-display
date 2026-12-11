@@ -41,7 +41,9 @@ try {
     await send('Page.navigate', { url: 'about:blank' });
     await send('Runtime.evaluate', { expression: '0' });
     await send('Page.navigate', { url });
-    await sleep(2500);
+    // Wait until the screen has drawn its times (or its setup), not a fixed pause.
+    for (let i = 0; i < 40; i++) { const r = await send("Runtime.evaluate", { expression: "document.querySelectorAll(\"#rows tr\").length || document.getElementById(\"setup\").hidden === false ? 1 : 0", returnByValue: true }); if (r.result && r.result.value) break; await sleep(250); }
+    await sleep(1200);
     const shot = await send('Page.captureScreenshot', { format: 'png' });
     writeFileSync(`${OUT}${name}.png`, Buffer.from(shot.data, 'base64'));
     console.log(`${name}.png ${w}x${h}`);
