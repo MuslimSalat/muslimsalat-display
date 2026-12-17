@@ -2,6 +2,8 @@
 
 Prepared 11 Dec 2026.
 
+**Amazon Appstore: LIVE since 16 Dec 2026** (Fire OS release, 100% rollout): https://www.amazon.com/dp/B0HVQTKS5D (also reached by https://www.amazon.com/gp/mas/dl/android?p=com.muslimsalat.display). Listed on muslimsalat.com/apps under "Mosque TV display".
+
 **Status (11 Dec 2026):** Google Play — submitted for review on 11 Dec 2026 (Noora Labs account, `com.muslimsalat.display`, app id 4974630776570103012): production release 1.0.0 (1), 178 countries, phones/tablets and Android TV (opted in to TV review), content rating Everyone / all ages, no ads, no advertising ID. Google says reviews usually take up to seven days. 
 
 Amazon Appstore — developer account Noora Labs Ltd created 11 Dec 2026; app "MuslimSalat Display" (Lifestyle › Religion & Spirituality, 15 listing languages) set up with listing, icons, tablet and Fire TV screenshots, Fire TV icon and background, free in all countries, 18+, content rating questionnaire (location-based services: yes; everything else none), user-data questionnaire (approximate location and search history for app functionality, not shared), signed APK uploaded (DRM off, Fire tablets + Fire TV, automotive off), testing instructions added. Submitted for review 11 Dec 2026 (release status: Submitted).
